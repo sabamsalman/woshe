@@ -1,0 +1,83 @@
+.productSwiper{
+  max-width: 1500px;
+  margin: 20px auto;
+  padding: 0 40px;
+  width: 100%;
+}
+
+.product{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow:hidden;
+}
+
+.product img{
+  width: 94%;
+  height: 295px;
+  object-fit: cover;
+  transition:.3s;
+  display: block;
+  margin: 10 auto;
+}
+
+.product img:hover{
+  transform:scale(1.03);
+  opacity:.9;
+}
+
+.product h3{
+  font-size:17px;
+  margin-top:18px;
+}
+
+.product .code{
+  color:#595959;
+  font-size:14px;
+}
+
+.product .price{
+  position: relative;
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 12px;
+  overflow: hidden;
+  width: 200px;
+  height: 32px;
+}
+
+.product .price::after{
+  content: "خرید";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #5B775E;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(100%);
+  transition: 0.3s ease;
+}
+
+.product:hover .price::after{
+  transform: translateY(0);
+}
+
+.product:hover .price{
+  color: transparent;
+}
+
+.header{
+  position: relative;
+  z-index: 99999;
+}
+
+.header-left{
+  position: relative;
+}
+

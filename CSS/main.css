@@ -1,0 +1,131 @@
+@import url(all.css);
+@import url(banner.css);
+@import url(header.css);
+@import url(trends.css);
+@import url(glad.css);
+@import url(product.css);
+@import url(footer.css);
+
+@media (max-width:1200px){
+    .header-right{
+        transform:translateX(80px);
+    }
+
+    .header-left{
+        transform:translateX(-80px);
+    }
+
+    .menu{
+        gap:18px;
+    }
+
+    .menu a{
+        font-size:13px;
+    }
+}
+
+@media (max-width:992px){
+
+    .header{
+        height:auto;
+        display:flex;
+        flex-direction:column;
+        padding:20px;
+        gap:20px;
+    }
+
+    .header-right,
+    .header-center,
+    .header-left{
+        transform:none;
+        width:100%;
+    }
+
+    .logo-section{
+        justify-content:center;
+    }
+
+    .logo-section svg{
+        width:160px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .menu a{
+        font-size:13px;
+    }
+
+    .header-left{
+        align-items:center;
+        gap:15px;
+    }
+
+    .icons-row{
+        justify-content:center;
+    }
+
+    #tmn{
+        margin-left:0;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .side-menu{
+        width:300px;
+        padding:25px;
+    }
+
+    .side-logo svg{
+        width:150px;
+    }
+
+    .side-links li a{
+        font-size:16px;
+    }
+
+}
+
+
+@media (max-width:480px){
+
+    .banner{
+        flex-wrap:wrap;
+        height:auto;
+        padding:10px;
+        text-align:center;
+        line-height:1.8;
+    }
+
+    .banner img{
+        width:65px;
+    }
+
+    .side-menu{
+        width:100%;
+        right:-100%;
+    }
+
+    .side-menu.show{
+        right:0;
+    }
+
+    .dropdown-content{
+        width:220px;
+        right:-50px;
+    }
+
+    .dropdown-content a{
+        font-size:14px;
+    }
+
+    .logo-section svg{
+        width:140px;
+    }
+
+}

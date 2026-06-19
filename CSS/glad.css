@@ -1,0 +1,48 @@
+.glad {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 50px;
+}
+
+.glad svg {
+    width: 175px;
+    height: 80px;
+    margin-bottom: 20px;
+    margin-right: 565px;
+}
+
+.trust {
+    font-family: 'Nautigal', sans-serif;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 0 0 40px 0;
+    margin-right: 435px;
+}
+
+
+
+.title-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.box {
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 30px;
+    color: #5B775E;
+}
+
+.allview{
+  font-size: 14px;
+  color: black;
+  cursor: pointer;
+  margin: 0;
+}
+
+.allview:hover{
+  color: #5B775E;
+}

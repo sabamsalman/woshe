@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'YekanBakh', sans-serif;
+}
+
+body {
+  color: #333;
+  direction: rtl;
+  text-align: right;
+  background: white;
+  overflow-x: hidden;
+}
+
+@font-face {
+    font-family: 'YekanBakh';
+    src: url('../fonts/fonnts.com-YekanBakh-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nautigal';
+    src: url('../fonts/TheNautigal-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
